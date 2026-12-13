@@ -1,3 +1,5 @@
+import type { ReactElement } from "react";
+
 export interface BookingWorkspaceProps {
   organizationName: string;
   branchName?: string;
@@ -10,7 +12,7 @@ export function BookingWorkspace({
   branchName = "Cabang Utama",
   apiBaseUrl,
   roleLabel = "Pengelola",
-}: BookingWorkspaceProps) {
+}: BookingWorkspaceProps): ReactElement {
   return (
     <section data-tampiloka-module="booking-workspace">
       <h2>
